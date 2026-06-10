@@ -4,15 +4,15 @@ version: 2.0.0-nullsafety.1
 homepage: https://github.com/FilledStacks/sqflite_migration
 
 environment:
-  sdk: '>=2.12.0 <3.9.3'
+  sdk: '>=2.12.0 <4.0.0'
   flutter: ">=3.7.0"
 
 dependencies:
   flutter:
     sdk: flutter
   get_it: ^8.2.0
-  shared_preferences: ^2.5.3
-  sqflite: ^2.4.2
+  shared_preferences: ^2.5.5
+  sqflite: ^2.4.3
 
 dev_dependencies:
   flutter_test:
